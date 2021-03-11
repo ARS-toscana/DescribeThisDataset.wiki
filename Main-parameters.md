@@ -1,12 +1,8 @@
-- **NameDataset (str)**: name of dateset to be described
-- **Individual (bool, default='TRUE')**: TRUE if the dataset contains one row per unit of observation 
+- **Dataset (str)**: (data.table/data.frame) a dataset to be described
+- **Individual (bool, default='TRUE')**: if TRUE, the dataset is at individual level, otherwise it is an aggregate dataset 
 - **ColumnN (string)**: if Individual is FALSE, this is the name of the column that contains the weight of the row 
 - **Cols (str, default='ALL')**: columns in the dataset to be described
-- **ColsNumeric (list of strings, optional)**: columns to be considered as numeric
-- **ColsCategorical (list of strings, optional)**: columns to be considered as categrical
-- **ColsBinary (list of strings, optional)**: columns to be considered as binary
-- **ColsDates (list of strings, optional)**: columns to be considered as dates
-- **ColsBool (list of strings, optional)**: columns to be considered as boolean
+- **ColsFormat (list, default=list())**: ist of the format of the columns to be described
 - **HeadOfDataset (bool, default='FALSE')**: If this is TRUE, the first 5 rows of the dataset are printed in the HTML output file
 - **PathOutputFolder (str)**:  name of output folder in which the HTLM file is saved
 - **NameOutputFile(str, default=’Description_of_NameDataset’)**:  name of HTML file

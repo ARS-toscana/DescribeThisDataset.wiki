@@ -4,6 +4,6 @@
 - **Cols (str, default='ALL')**: columns in the dataset to be described
 - **ColsFormat (list, default=list())**: ist of the format of the columns to be described
 - **HeadOfDataset (bool, default='TRUE')**: If this is TRUE, the first 5 rows of the dataset are printed in the HTML output file
-- **StructureOfDataset (boolean, default=TRUE)**: if TRUE returns the output of the "struct" function
+- **StructureOfDataset (boolean, default=FALSE)**: if TRUE returns the output of the "str" function
 - **PathOutputFolder (str, default= paste0(thisdir,"/g_describeHTML"))**:  name of output folder in which the HTLM file is saved
 - **NameOutputFile(str, default=’Description_of_NameDataset’)**:  name of HTML file

@@ -1,5 +1,5 @@
 ## Render function
-source at this [link](https://www.rdocumentation.org/packages/rmarkdown/versions/2.6/topics/render)
+[rdocumentation](https://www.rdocumentation.org/packages/rmarkdown/versions/2.6/topics/render)
 
 
 - **input**: The input file to be rendered. This can be an R script (.R), an R Markdown document (.Rmd), or a plain markdown document.
